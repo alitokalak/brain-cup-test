@@ -1,1 +1,2 @@
-# brain-cup-test
+# Brain Cup test
+Telefonda deneme kopyası.
